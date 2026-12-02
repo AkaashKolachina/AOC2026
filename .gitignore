@@ -1,0 +1,17 @@
+# Secrets & personal AoC credentials
+.env
+
+# Advent of Code copyright & personal input files (never commit!)
+days/*/input.txt
+days/*/puzzle.md
+days/*/submissions.json
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
