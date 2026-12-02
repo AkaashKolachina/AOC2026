@@ -1,9 +1,10 @@
 # Secrets & personal AoC credentials
 .env
 
-# Advent of Code copyright & personal input files (never commit!)
+# Advent of Code copyright, personal input & sample files (never commit!)
 days/*/input.txt
 days/*/puzzle.md
+days/*/sample*.txt
 days/*/submissions.json
 
 # Python caches & environments
